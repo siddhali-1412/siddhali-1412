@@ -4,7 +4,6 @@
 - 💞️ I’m looking to collaborate on fun projects
 - 📫 How to reach me siddhaliburande9@gmail.com
 - 😄 Pronouns: she/her
-- ⚡ Fun fact: I am fun
 
 <!---
 siddhali-1412/siddhali-1412 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
